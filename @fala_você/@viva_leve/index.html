@@ -1,0 +1,94 @@
+<<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mentalis Player - Som & Conexão</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app-container">
+        
+        <header class="top-bar">
+            <div class="brand">
+                <span class="brand-icon">🔮</span>
+                <h1>Mentalis</h1>
+            </div>
+            
+            <div class="search-box">
+                <input type="text" placeholder="Buscar sons, frequências ou mantras...">
+            </div>
+            
+            <div class="translator">
+                <select aria-label="Traduzir página">
+                    <option value="pt">🌐 PT</option>
+                    <option value="en">🌐 EN</option>
+                    <option value="es">🌐 ES</option>
+                </select>
+            </div>
+        </header>
+
+        <main class="content-section">
+            <div class="welcome-text">
+                <h2>Sua Jornada de Calmaria</h2>
+                <p>Clique em uma atmosfera para liberar as faixas e iniciar sua meditação.</p>
+            </div>
+            
+            <div class="music-grid">
+                
+                <div class="music-folder" onclick="selecionarPasta('Sons do Oceano', 'Ondas Calmas', 'https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3', this)">
+                    <div class="vinyl-wrapper">
+                        <div class="vinyl-disc"></div>
+                        <div class="folder-cover">🌊</div>
+                    </div>
+                    <h3>Sons do Oceano</h3>
+                    <p>Marés lentas para acalmar os batimentos cardíacos.</p>
+                    <span class="badge">Ouvir Agora</span>
+                </div>
+
+                <div class="music-folder" onclick="selecionarPasta('Frequências de Cura', 'Solfeggio 432Hz', 'https://www.soundhelix.com/examples/mp3/SoundHelix-Song-2.mp3', this)">
+                    <div class="vinyl-wrapper">
+                        <div class="vinyl-disc"></div>
+                        <div class="folder-cover">✨</div>
+                    </div>
+                    <h3>Frequências 432Hz</h3>
+                    <p>Sons harmônicos para reequilíbrio mental e foco.</p>
+                    <span class="badge">Ouvir Agora</span>
+                </div>
+
+                <div class="music-folder" onclick="selecionarPasta('Calmaria Noturna', 'Sono Profundo', 'https://www.soundhelix.com/examples/mp3/SoundHelix-Song-3.mp3', this)">
+                    <div class="vinyl-wrapper">
+                        <div class="vinyl-disc"></div>
+                        <div class="folder-cover">🧘</div>
+                    </div>
+                    <h3>Espaço Interior</h3>
+                    <p>Melodias contínuas para relaxamento profundo.</p>
+                    <span class="badge">Ouvir Agora</span>
+                </div>
+
+            </div>
+        </main>
+
+        <footer class="player-footer">
+            <div class="track-info">
+                <div class="track-thumb" id="player-icon">🎵</div>
+                <div>
+                    <h4 id="player-title">Nenhuma música tocando</h4>
+                    <p id="player-album">Selecione uma atmosfera acima</p>
+                </div>
+            </div>
+            
+            <div class="controls-wrapper">
+                <audio id="main-audio" controls>
+                    <source id="audio-source" src="" type="audio/mpeg">
+                    Seu navegador não suporta áudio.
+                </audio>
+            </div>
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
